@@ -1,0 +1,13 @@
+Execute these lines from a normal command prompt within the folder containing the Python scripts. V2 is functionally identical to V1, with some alterations to the script so many antivirus and malware scanners don't get false positives. The Enterprise version adds a lot more functions.
+
+# Workspace cache clear
+rmdir /s /q build
+rmdir /s /q dist
+del /q *.spec
+
+# Build Pipeline execution runs
+pyinstaller --clean --onefile --noconsole -n "StorageManager_V1" --version-file "file_version_infoBasic_V1.txt" --add-data "C:\Users\YOUR USERNAME HERE\AppData\Roaming\Python\Python313\site-packages\customtkinter;customtkinter/" storage_manager_v1.py
+
+pyinstaller --clean --onefile --noconsole -n "StorageManager_V2" --version-file "file_version_infoBasic_V2.txt" --add-data "C:\Users\YOUR USERNAME HERE\AppData\Roaming\Python\Python313\site-packages\customtkinter;customtkinter/" storage_manager_v2.py
+
+pyinstaller --clean --onefile --noconsole -n "StorageManager_Enterprise" --version-file "file_version_info_enterprise.txt" --add-data "C:\Users\YOUR USERNAME HERE\AppData\Roaming\Python\Python313\site-packages\customtkinter;customtkinter/" storage_manager_enterprise.py

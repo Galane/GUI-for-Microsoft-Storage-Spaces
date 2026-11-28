@@ -1,0 +1,1 @@
+Performance tests of an EAGET G20Pro dual 500GB USB 3.0 HDD at different RAID0 cluster sizes, configured using this Storage Spaces GUI. Single.jpg is the performance test on one of the two drives on its own.

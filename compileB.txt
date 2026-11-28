@@ -1,0 +1,1 @@
+pyinstaller --clean --onedir --noconsole --name "storage_managerB" --icon="storage_icon.ico" --version-file "file_version_infoBasic_V1.txt" --collect-all customtkinter storage_manager_V1.py
